@@ -35,24 +35,6 @@ Principaux enseignements :
 - Les zones urbaines (USA, Australie, Allemagne) offrent le plus fort potentiel
 - Vendre en volume ≠ gagner plus — certains produits très vendus génèrent peu de marge
 
-Comment utiliser ce projet :
-
-Clone le repo :
-
-- bashgit clone https://github.com/TON_USERNAME/Urban_Cycle.git
-
-Installe les dépendances Python :
-
-- bashpip install pandas matplotlib seaborn jupyter
-
-Lance le notebook :
-
-- bashjupyter notebook UrbanCycle_Analyse_Kirstetter-Fender.ipynb
-
-Ouvre le dashboard dans Power BI Desktop :
-
-- UrbanCycle_Dashboard_Kirstetter-Fender.pbix
-
 Auteur :
 Philippe Kirstetter-Fender
 Projet réalisé dans le cadre de la certification Data Analyst — Wild Code School
